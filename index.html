@@ -1,107 +1,28 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scooby-Doo - Mistérios e Aventuras</title>
-    
-    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/en/5/53/Scooby-Doo.png">
-
-    <meta name="description" content="Página sobre Scooby-Doo e sua turma de mistérios">
-    <meta name="author" content="Alexander">
+    <title>Cadastro Simples</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
-rel="stylesheet">
 </head>
 <body>
-    <!-- Cabeçalho principal -->
-    <header>
-        <h1 id="topo">Scooby-Doo e a Máquina de Mistério 🐶</h1>
-        <nav>
-            <a href="#historia">História</a> |
-            <a href="#personagens">Personagens</a> |
-            <a href="#curiosidades">Curiosidades</a>
-        </nav>
-    </header>
-    <main>
-        <section id="historia" class="conteudo">
-            <h2>A História de Scooby-Doo</h2>
-            <p>
-                Scooby-Doo é um desenho animado muito famoso criado pela Hanna-Barbera.
-                A série acompanha um grupo de amigos que viaja pela Máquina de Mistério
-                resolvendo casos sobrenaturais.
-            </p>
-            <p>
-                Apesar dos monstros parecerem assustadores, quase sempre os mistérios
-                são causados por pessoas tentando assustar os outros para esconder
-                algum segredo.
-            </p>
-            <img 
-                src="https://upload.wikimedia.org/wikipedia/en/5/53/Scooby-Doo.png"
-                alt="Imagem do personagem Scooby-Doo"
-                width="300">
-        </section>
-        <section id="personagens" class="conteudo">
-            <h2>Principais Personagens</h2>
-            <p>
-                A equipe da Máquina de Mistério possui personagens muito conhecidos,
-                cada um com uma personalidade diferente.
-            </p>
-            <!-- Lista não ordenada -->
-            <ul>
-                <li>Scooby-Doo</li>
-                <li>Salsicha</li>
-                <li>Velma</li>
-                <li>Daphne</li>
-                <li>Fred</li>
-            </ul>
-            <h3>Personagens mais medrosos 👻</h3>
-            <!-- Lista ordenada -->
-            <ol>
-                <li>Scooby-Doo</li>
-                <li>Salsicha</li>
-                <li>Os vilões quando são descobertos</li>
-            </ol>
-        </section>
-        <section id="curiosidades" class="conteudo">
-            <h2>Curiosidades Sobre o Desenho</h2>
-            <p>
-                O nome “Scooby-Doo” foi inspirado em uma música de Frank Sinatra.
-                O desenho foi criado em 1969 e continua famoso até hoje.
-            </p>
-            <p>
-                Muitos filmes, séries e jogos foram produzidos ao longo dos anos,
-                tornando Scooby-Doo um dos desenhos mais conhecidos do mundo.
-            </p>
-            <!-- Link externo -->
-            <p>
-                Saiba mais no site oficial da 
-                <a href="https://www.warnerbros.com/" target="_blank">
-                    Warner Bros
-                </a>.
-            </p>
-            <!-- Link interno -->
-            <p>
-                <a href="#topo">Voltar ao topo da página</a>
-            </p>
-        </section>
-        <!-- Extra opcional com iframe -->
-        <section class="conteudo">
-            <h2>Vídeo de Scooby-Doo</h2>
-            <iframe 
-                width="560" 
-                height="315" 
-                src="https://www.youtube.com/embed/o3dbeI0BU1k"
-                title="Vídeo do Scooby-Doo">
-            </iframe>
-        </section>
-    </main>
-    <footer>
-        <p>Página desenvolvida para atividade de HTML 📚</p>
-    </footer>
-</body>
 
+    <div class="container">
+        <h2>Cadastro de Aluno</h2>
+
+        <form>
+            <label>Nome:</label>
+            <input type="text" placeholder="Digite seu nome">
+
+            <label>E-mail:</label>
+            <input type="email" placeholder="Digite seu e-mail">
+
+            <label>Idade:</label>
+            <input type="number" placeholder="Digite sua idade">
+
+            <input type="submit" value="Cadastrar">
+        </form>
+    </div>
+
+</body>
 </html>
