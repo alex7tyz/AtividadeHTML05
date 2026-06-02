@@ -1,28 +1,118 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <title>Cadastro Simples</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Formulário de Cadastro</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-color: #404040;
+    }
+
+    form{
+        width: 100%;
+        max-width: 400px;
+        margin: auto;
+        padding: 20px;
+        background-color: white;
+        border-radius: 10px;
+    }
+
+    label{
+        display: block;
+        margin-top: 10px;
+    }
+
+    input, select, textarea{
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0;
+        box-sizing: border-box;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus{
+        background-color: rgb(160, 160, 160);
+    }
+
+    button{
+        width: 100%;
+        padding: 10px;
+        background-color: rgb(0, 30, 255);
+        border: none;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+
+    button:hover{
+        background-color: black;
+        color: white;
+    }
+
+    .opcao{
+        width: auto;
+    }
+</style>
+
 </head>
 <body>
 
-    <div class="container">
-        <h2>Cadastro de Aluno</h2>
+<form>
 
-        <form>
-            <label>Nome:</label>
-            <input type="text" placeholder="Digite seu nome">
+    <fieldset>
+        <legend>Dados Pessoais</legend>
 
-            <label>E-mail:</label>
-            <input type="email" placeholder="Digite seu e-mail">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required>
 
-            <label>Idade:</label>
-            <input type="number" placeholder="Digite sua idade">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
 
-            <input type="submit" value="Cadastrar">
-        </form>
-    </div>
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" required>
+
+        <label for="data">Data de Nascimento</label>
+        <input type="date" id="data" name="data">
+
+        <label for="curso">Curso</label>
+        <select id="curso" name="curso">
+            <option>ADS</option>
+            <option>Engenharia de Software</option>
+            <option>Ciência da Computação</option>
+        </select>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Informações Extras</legend>
+
+        Sexo:
+        <input class="opcao" type="radio" name="sexo"> Masculino
+        <input class="opcao" type="radio" name="sexo"> Feminino
+
+        <br><br>
+
+        Interesses:
+        <input class="opcao" type="checkbox"> Tecnologia
+        <input class="opcao" type="checkbox"> Jogos
+
+        <br><br>
+
+        <label for="comentario">Comentários</label>
+        <textarea id="comentario"></textarea>
+
+        <label for="foto">Upload de Foto</label>
+        <input type="file" id="foto">
+
+    </fieldset>
+
+    <button type="submit">Enviar</button>
+
+</form>
 
 </body>
 </html>
